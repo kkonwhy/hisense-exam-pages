@@ -1,0 +1,15 @@
+海信期末复习题练习——GitHub Pages 测试版
+
+1. Supabase SQL Editor 运行：supabase/github_pages_migration.sql
+2. Authentication → Providers → Email：关闭 Confirm email
+3. PowerShell 部署 Edge Function：
+   npx supabase@latest login
+   npx supabase@latest link --project-ref 你的项目编号
+   npx supabase@latest functions deploy admin-user-action --no-verify-jwt
+4. 修改 config.js：填写 Project URL 和 Publishable key
+5. 本地测试：python -m http.server 8080
+6. 新建公开仓库 hisense-exam-pages，上传全部文件
+7. Settings → Pages → main / (root)
+8. 打开：https://kkonwhy.github.io/hisense-exam-pages/
+
+注意：config.js 中不能出现 Secret key/service_role/数据库密码。
